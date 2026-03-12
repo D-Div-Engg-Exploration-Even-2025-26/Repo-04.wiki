@@ -1,0 +1,4 @@
+A Gear Train or a gear set is a machine element of a mechanical system formed by mounting two or more gears on a frame such that the teeth of the gears engage. Gear teeth are designed to ensure the pitch circles of engaging gears roll on each other without slipping, providing a smooth transmission of rotation from one gear to the next, Features include:
+The gear ration of the pitch circles of making gears defines the speed ratio and the mechanical advantage of the gear set.
+The speed ratio of chain and belt drives are computed in the same way as gear ratios.
+Source: [https://en.wikipedia.org/wiki/Gear_train](https://en.wikipedia.org/wiki/Gear_train)
