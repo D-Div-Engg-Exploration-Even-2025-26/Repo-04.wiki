@@ -3,5 +3,5 @@
 [[1. Team information]]
 [[2. Pertinent information gathering]]
 [[3. Problem Definition]]
-[[8. Sustainability calculations]]
+[[9. Embodied energy calculations]]
 [[7. Motor and Adapter selection calculations]]
