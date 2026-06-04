@@ -4,4 +4,4 @@
 [[2. Pertinent information gathering]]
 [[3. Problem Definition]]
 [[8. Sustainability calculations]]
-[[9. Motor and Adapter selection]]
+[[7. Motor and Adapter selection calculation]]
