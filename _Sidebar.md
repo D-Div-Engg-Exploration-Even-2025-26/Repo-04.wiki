@@ -5,6 +5,6 @@
 [[3. Problem Definition]]
 [[4.Concept generation]]
 [[5. Concept Evaluation and Product Architecture]]
-[[9. Embodied energy calculations]]
-[[9. Embodied energy calculations]]
 [[7. Motor and Adapter selection calculations]]
+[[8. Physical Implementation]]
+[[9. Embodied energy calculations]]
