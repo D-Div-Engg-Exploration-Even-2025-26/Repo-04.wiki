@@ -3,5 +3,6 @@
 [[1. Team information]]
 [[2. Pertinent information gathering]]
 [[3. Problem Definition]]
+[[4.Concept generation]]
 [[9. Embodied energy calculations]]
 [[7. Motor and Adapter selection calculations]]
